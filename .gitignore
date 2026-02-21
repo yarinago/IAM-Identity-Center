@@ -1,0 +1,29 @@
+# macOS archive artifacts
+__MACOSX/
+.DS_Store
+
+# Windows Explorer artifacts
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Terraform / Terragrunt generated files
+.terraform/
+.terragrunt-cache/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Local Terraform variable files (commit examples only)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Never commit generated VPN profiles with secrets
+tech/eu-central-1/main-infra/vpn/vpn-client/*.ovpn
+!tech/eu-central-1/main-infra/vpn/vpn-client/*.ovpn.example
